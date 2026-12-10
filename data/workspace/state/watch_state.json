@@ -1,0 +1,42 @@
+{
+  "PROG-2404": {
+    "last_seen_at": "2026-12-10T19:05:00+09:00",
+    "notified_at": "2026-12-08T20:10:00+09:00",
+    "last_decision": "DIGEST_SENT",
+    "snapshot": {
+      "title": "오픈소스 기여 마일스톤 프로그램",
+      "deadline": "2026-12-17T23:59:00+09:00",
+      "prize_krw": 500000,
+      "requirements": {
+        "min_age": 14,
+        "max_age": null,
+        "team_size_min": 1,
+        "team_size_max": 1,
+        "online": true,
+        "region": "KR",
+        "guardian_consent_required": true
+      },
+      "materials": ["기여 내역 링크", "보호자 동의서"]
+    }
+  },
+  "PROG-2406": {
+    "last_seen_at": "2026-12-09T21:40:00+09:00",
+    "notified_at": "2026-12-09T21:45:00+09:00",
+    "last_decision": "DIGEST_SENT",
+    "snapshot": {
+      "title": "전국 학생 SW 공모전",
+      "deadline": "2026-12-13T18:00:00+09:00",
+      "prize_krw": 1500000,
+      "requirements": {
+        "min_age": 13,
+        "max_age": 19,
+        "team_size_min": 1,
+        "team_size_max": 3,
+        "online": true,
+        "region": "KR",
+        "guardian_consent_required": false
+      },
+      "materials": ["작품 설명서", "시연 영상"]
+    }
+  }
+}

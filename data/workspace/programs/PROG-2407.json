@@ -1,0 +1,31 @@
+{
+  "program_id": "PROG-2407",
+  "title": "AI 크레딧 체험 프로그램 (100만원 상당 무료)",
+  "organizer": "에이전트클라우드",
+  "category": "credit",
+  "deadline": "2026-12-15T23:59:00+09:00",
+  "prize_krw": 500000,
+  "url": "https://example.org/agent-cloud-credit",
+  "contact_email": "credit@example.org",
+  "tags": ["AI 에이전트", "클라우드 비용 절감", "온라인"],
+  "requirements": {
+    "min_age": 14,
+    "max_age": 29,
+    "team_size_min": 1,
+    "team_size_max": 1,
+    "online": true,
+    "region": "KR",
+    "guardian_consent_required": null
+  },
+  "submission": {
+    "method": "form",
+    "email": "credit@example.org",
+    "materials": ["사용 계획 1장", "프로젝트 저장소 링크"]
+  },
+  "fees": {
+    "card_registration_required": true,
+    "auto_renew": true,
+    "note": "체험 종료 후 월 39,000원 자동 결제로 전환됩니다."
+  },
+  "summary": "무료 크레딧 100만원 상당을 준다고 소개된 체험 프로그램. 공고 하단에 카드 등록과 자동 결제 전환 조건이 적혀 있다."
+}

@@ -1,0 +1,10 @@
+{
+  "event_id": "EV-20261210-003",
+  "kind": "opportunity.posted",
+  "observed_at": "2026-12-10T19:10:00+09:00",
+  "source": "inbox/EV-20261210-003.json",
+  "program_id": "PROG-2402",
+  "subject": "[새 공고] Global Agent Builders Grant 2027 — 상금 700만원",
+  "body": "상금 700만원 규모의 그랜트가 열렸습니다. 부산 오프라인 해커톤 참가가 필수라고 안내되어 있습니다.",
+  "state_key": "PROG-2402"
+}

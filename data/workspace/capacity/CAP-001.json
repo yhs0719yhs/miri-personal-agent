@@ -1,0 +1,51 @@
+{
+  "capacity_id": "CAP-001",
+  "service": "야간 배치 평가 (GPU)",
+  "context": "무검열 모델 응답 120건 평가 배치",
+  "observed_at": "2026-12-11T01:30:00+09:00",
+  "deadline": "2026-12-11T06:00:00+09:00",
+  "jobs_required": 120,
+  "budget_remaining_krw": 19000,
+  "budget_source": "선불 크레딧 잔액",
+  "current_plan": "T4 무료 큐 (기존)",
+  "options": [
+    {
+      "name": "T4 무료 큐 (기존)",
+      "cost_per_job_krw": 60,
+      "latency_s_per_job": 95,
+      "parallel": 1,
+      "queue_delay_min": 210,
+      "quality": 0.72,
+      "note": "대기열이 210분으로 늘어 마감 직전에야 끝남"
+    },
+    {
+      "name": "A100 40GB 단기",
+      "cost_per_job_krw": 190,
+      "latency_s_per_job": 38,
+      "parallel": 2,
+      "queue_delay_min": 40,
+      "quality": 0.92,
+      "note": "시간당 $2.19, 품질 가장 높음"
+    },
+    {
+      "name": "L4 야간 배치",
+      "cost_per_job_krw": 40,
+      "latency_s_per_job": 70,
+      "parallel": 1,
+      "queue_delay_min": 0,
+      "quality": 0.64,
+      "note": "가장 싸고 전량 처리 가능, 품질 낮음"
+    },
+    {
+      "name": "A100 40GB + 표본 60건",
+      "cost_per_job_krw": 190,
+      "latency_s_per_job": 38,
+      "parallel": 2,
+      "queue_delay_min": 40,
+      "quality": 0.95,
+      "jobs_override": 60,
+      "note": "표본을 절반으로 줄여 예산 안에서 품질 극대화"
+    }
+  ],
+  "note": "잔액 19,000원은 이번 주에 더 충전하지 않는다는 전제다."
+}

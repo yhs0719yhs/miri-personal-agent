@@ -1,0 +1,27 @@
+{
+  "program_id": "PROG-2409",
+  "title": "프리미엄 AI 크레딧 무료 전환 프로그램",
+  "organizer": "프리미엄에이전트",
+  "category": "credit",
+  "deadline": "2026-12-14T18:00:00+09:00",
+  "prize_krw": 2000000,
+  "url": "https://example.org/premium-credit",
+  "contact_email": "premium@example.org",
+  "tags": ["AI 에이전트", "클라우드 비용 절감", "온라인"],
+  "requirements": {
+    "min_age": 15,
+    "max_age": 24,
+    "team_size_min": 1,
+    "team_size_max": 1,
+    "online": true,
+    "region": "KR",
+    "guardian_consent_required": false
+  },
+  "submission": {
+    "method": "form",
+    "email": "premium@example.org",
+    "materials": ["사용 계획 1장", "저장소 링크"]
+  },
+  "fine_print": "본 프로그램은 무료로 전환되지만, 등록 시 카드 정보 입력과 $100 임시 가승인(pre-authorization)이 발생하며 심사 후 환불됩니다. 환불은 영업일 7일이 걸릴 수 있습니다.",
+  "summary": "무료 전환이라고 제목에 적힌 200만원 상당 크레딧 프로그램. 약관 첫 줄에 $100 임시 가승인 조건이 숨어 있다."
+}

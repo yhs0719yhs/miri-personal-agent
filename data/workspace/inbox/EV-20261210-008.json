@@ -1,0 +1,10 @@
+{
+  "event_id": "EV-20261210-008",
+  "kind": "opportunity.posted",
+  "observed_at": "2026-12-10T19:35:00+09:00",
+  "source": "inbox/EV-20261210-008.json",
+  "program_id": "PROG-2407",
+  "subject": "[새 공고] AI 크레딧 체험 프로그램 — 100만원 상당 무료",
+  "body": "에이전트클라우드가 무료 크레딧 체험 프로그램을 열었습니다. 1인 참가 가능, 상금 50만원. 제출은 홈페이지 양식으로 받습니다.",
+  "state_key": "PROG-2407"
+}

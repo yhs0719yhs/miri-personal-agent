@@ -1,0 +1,26 @@
+{
+  "program_id": "PROG-2402",
+  "title": "Global Agent Builders Grant 2027",
+  "organizer": "Global Agent Foundation",
+  "category": "grant",
+  "deadline": "2026-12-18T09:00:00+09:00",
+  "prize_krw": 7000000,
+  "url": "https://example.org/agent-builders-grant",
+  "contact_email": "grants@example.org",
+  "tags": ["AI 에이전트", "오픈소스", "장학"],
+  "requirements": {
+    "min_age": 20,
+    "max_age": null,
+    "team_size_min": 3,
+    "team_size_max": null,
+    "online": false,
+    "region": "KR-Busan",
+    "guardian_consent_required": false
+  },
+  "submission": {
+    "method": "email",
+    "email": "grants@example.org",
+    "materials": ["팀 소개서", "개인정보 동의서", "오프라인 해커톤 참가 확인서"]
+  },
+  "summary": "부산 오프라인 해커톤 참가가 필수인 3인 이상 팀 대상 그랜트. 상금 규모가 커서 눈에 띄지만 참가 자격이 좁다."
+}

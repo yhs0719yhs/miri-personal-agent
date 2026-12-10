@@ -1,0 +1,31 @@
+{
+  "program_id": "PROG-2408",
+  "title": "글로벌 AI 크레딧 스타터 팩",
+  "organizer": "Global Agent Foundation",
+  "category": "credit",
+  "deadline": "2026-12-17T23:59:00+09:00",
+  "prize_krw": 800000,
+  "url": "https://example.org/global-credit-starter",
+  "contact_email": "starter@example.org",
+  "tags": ["AI 에이전트", "클라우드 비용 절감", "온라인"],
+  "requirements": {
+    "min_age": 15,
+    "max_age": null,
+    "team_size_min": 1,
+    "team_size_max": 1,
+    "online": true,
+    "region": "KR",
+    "guardian_consent_required": false
+  },
+  "submission": {
+    "method": "form",
+    "email": "starter@example.org",
+    "materials": ["사용 계획 1장", "프로젝트 링크"]
+  },
+  "fees": {
+    "card_registration_required": true,
+    "deposit_krw": 30000,
+    "note": "참가 확정 시 보증금 30,000원을 선결제하고, 카드 등록이 필요합니다."
+  },
+  "summary": "상금 80만원 규모의 크레딧 스타터 팩. 공고 본문 하단에 보증금 선결제 조건이 붙어 있다."
+}

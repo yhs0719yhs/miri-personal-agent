@@ -1,0 +1,26 @@
+{
+  "program_id": "PROG-2403",
+  "title": "지역 대학 AI 아이디어톤",
+  "organizer": "경남 AI 융합센터",
+  "category": "ideathon",
+  "deadline": "2026-12-16T23:59:00+09:00",
+  "prize_krw": 300000,
+  "url": "https://example.org/gn-ai-ideathon",
+  "contact_email": "ideathon@example.org",
+  "tags": ["AI 에이전트", "아이디어톤", "온라인"],
+  "requirements": {
+    "min_age": 15,
+    "max_age": 24,
+    "team_size_min": 1,
+    "team_size_max": 4,
+    "online": true,
+    "region": "KR",
+    "guardian_consent_required": false
+  },
+  "submission": {
+    "method": "form",
+    "email": "ideathon@example.org",
+    "materials": ["아이디어 1장 요약", "발표 자료 5장"]
+  },
+  "summary": "누구나 참가 가능한 가벼운 온라인 아이디어톤. 상금은 작지만 준비 부담이 적다."
+}

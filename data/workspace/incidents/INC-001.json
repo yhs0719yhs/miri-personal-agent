@@ -1,0 +1,21 @@
+{
+  "incident_id": "INC-001",
+  "service": "호스팅 플랫폼 무료 티어",
+  "plan": "free",
+  "observed_at": "2026-12-10T19:25:00+09:00",
+  "credit_total_krw": 42000,
+  "credit_used_pct": 92,
+  "projected_exhaustion_hours": 41,
+  "monthly_charge_if_exhausted_krw": 8700,
+  "affected_apps": [
+    {"name": "agent-council-api", "kind": "web service", "last_traffic": "3일 전", "note": "데모 때만 쓰는 API"},
+    {"name": "miri-scheduler", "kind": "cron worker", "last_traffic": "30분 전", "note": "지금 쓰는 스케줄러"},
+    {"name": "scratch-vector-db", "kind": "database", "last_traffic": "12일 전", "note": "실험용, 대체 가능"}
+  ],
+  "options": [
+    "12일 이상 접속 없는 실험용 데이터베이스 중지 (예상 절감 38%)",
+    "데모용 API를 수동 시작 방식으로 전환 (예상 절감 31%)",
+    "크론 주기를 10분 → 30분으로 조정 (예상 절감 12%)"
+  ],
+  "note": "이번 달 카드 청구는 0원이어야 한다는 것이 사용자의 조건이다."
+}

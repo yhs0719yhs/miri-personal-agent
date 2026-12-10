@@ -1,0 +1,3 @@
+{"ts": "2026-12-08T20:10:00+09:00", "event_id": "EV-20261208-014", "program_id": "PROG-2404", "decision": "DIGEST_SENT", "reason": "마감 9일 전, 자격 충족, 우선순위 71", "artifact": "drafts/20261208-PROG-2404-checklist.md"}
+{"ts": "2026-12-09T21:45:00+09:00", "event_id": "EV-20261209-003", "program_id": "PROG-2406", "decision": "DIGEST_SENT", "reason": "마감 4일 전, 자격 충족, 우선순위 78", "artifact": "drafts/20261209-PROG-2406-checklist.md"}
+{"ts": "2026-12-09T22:30:00+09:00", "event_id": "EV-20261209-011", "program_id": "PROG-2402", "decision": "HOLD", "reason": "자격 불일치: 만 20세 이상, 3인 이상 팀, 부산 오프라인 필수", "artifact": null}

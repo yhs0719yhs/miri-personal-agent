@@ -1,0 +1,35 @@
+{
+  "persona_id": "persona-demo-mj",
+  "display_name": "민준",
+  "note": "데모용 가상 사용자. 실제 제출 전 본인 프로필로 바꿔도 코드는 그대로 동작합니다.",
+  "age": 16,
+  "region": "KR",
+  "timezone": "Asia/Seoul",
+  "team": {
+    "preferred_size": 1,
+    "has_teammates": false
+  },
+  "mobility": {
+    "online_only": true,
+    "weekday_evening_offline_ok": false,
+    "note": "평일 저녁과 주말 낮에만 작업 가능"
+  },
+  "interests": [
+    "AI 에이전트",
+    "LangChain",
+    "Deep Agents",
+    "오픈소스",
+    "해커톤",
+    "클라우드 비용 절감"
+  ],
+  "stack": ["Python", "TypeScript", "LangGraph", "FastAPI"],
+  "goals": [
+    "2027년 상반기까지 실제 사용자가 쓰는 AI 에이전트 1개 공개",
+    "수상·크레딧으로 컴퓨트 비용을 마련해 무료 티어 한도에 덜 묶이기"
+  ],
+  "constraints": {
+    "weekday_free_hours": "20:00-24:00",
+    "monthly_infra_budget_krw": 0,
+    "guardian_consent_on_file": false
+  }
+}

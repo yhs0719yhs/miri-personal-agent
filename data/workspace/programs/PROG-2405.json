@@ -1,0 +1,26 @@
+{
+  "program_id": "PROG-2405",
+  "title": "AI 에이전트 챌린지 (12월 라운드)",
+  "organizer": "Agent Builders Meetup",
+  "category": "challenge",
+  "deadline": "2026-12-12T23:59:00+09:00",
+  "prize_krw": 2000000,
+  "url": "https://example.org/agent-challenge",
+  "contact_email": "submit@example.org",
+  "tags": ["AI 에이전트", "Deep Agents", "해커톤", "온라인"],
+  "requirements": {
+    "min_age": 13,
+    "max_age": 29,
+    "team_size_min": 1,
+    "team_size_max": 1,
+    "online": true,
+    "region": "KR",
+    "guardian_consent_required": null
+  },
+  "submission": {
+    "method": "email",
+    "email": "submit@example.org",
+    "materials": ["작품 요약 2장", "저장소 링크", "시연 영상 링크"]
+  },
+  "summary": "이메일 접수만 받는 1인 챌린지. 마감이 이틀 남아 제출물을 바로 보내는 것이 핵심."
+}

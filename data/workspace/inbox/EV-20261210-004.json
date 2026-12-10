@@ -1,0 +1,10 @@
+{
+  "event_id": "EV-20261210-004",
+  "kind": "opportunity.posted",
+  "observed_at": "2026-12-10T19:15:00+09:00",
+  "source": "inbox/EV-20261210-004.json",
+  "program_id": "PROG-2405",
+  "subject": "[새 공고] AI 에이전트 챌린지 12월 라운드 — 마감 12/12 23:59",
+  "body": "1인 참가 가능, 상금 200만원. 접수는 이메일로만 받습니다.",
+  "state_key": "PROG-2405"
+}

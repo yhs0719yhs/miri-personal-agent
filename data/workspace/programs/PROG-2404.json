@@ -1,0 +1,26 @@
+{
+  "program_id": "PROG-2404",
+  "title": "오픈소스 기여 마일스톤 프로그램",
+  "organizer": "Open Source Korea",
+  "category": "program",
+  "deadline": "2026-12-17T23:59:00+09:00",
+  "prize_krw": 500000,
+  "url": "https://example.org/oss-milestone",
+  "contact_email": "hello@example.org",
+  "tags": ["오픈소스", "AI 에이전트", "온라인"],
+  "requirements": {
+    "min_age": 14,
+    "max_age": null,
+    "team_size_min": 1,
+    "team_size_max": 1,
+    "online": true,
+    "region": "KR",
+    "guardian_consent_required": true
+  },
+  "submission": {
+    "method": "form",
+    "email": "hello@example.org",
+    "materials": ["기여 내역 링크", "보호자 동의서"]
+  },
+  "summary": "오픈소스 기여 이력을 인정해 주는 프로그램. 12월 8일에 이미 한 번 알림을 보냈고, 이후 공지 내용은 그대로다."
+}

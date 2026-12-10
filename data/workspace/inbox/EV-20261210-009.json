@@ -1,0 +1,10 @@
+{
+  "event_id": "EV-20261210-009",
+  "kind": "opportunity.posted",
+  "observed_at": "2026-12-10T19:37:00+09:00",
+  "source": "inbox/EV-20261210-009.json",
+  "program_id": "PROG-2408",
+  "subject": "[새 공고] 글로벌 AI 크레딧 스타터 팩 — 상금 80만원",
+  "body": "Global Agent Foundation이 크레딧 스타터 팩을 열었습니다. 1인 참가 가능, 온라인 접수입니다.",
+  "state_key": "PROG-2408"
+}

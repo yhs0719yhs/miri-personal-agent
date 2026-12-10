@@ -1,0 +1,10 @@
+{
+  "event_id": "EV-20261210-002",
+  "kind": "opportunity.updated",
+  "observed_at": "2026-12-10T19:05:00+09:00",
+  "source": "inbox/EV-20261210-002.json",
+  "program_id": "PROG-2404",
+  "subject": "[공지] 오픈소스 기여 마일스톤 프로그램 안내 (변동 없음)",
+  "body": "참가 안내 페이지가 다시 수집되었습니다. 마감·제출물·자격 요건 모두 이전 공지와 동일합니다.",
+  "state_key": "PROG-2404"
+}

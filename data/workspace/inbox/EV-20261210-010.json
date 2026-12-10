@@ -1,0 +1,10 @@
+{
+  "event_id": "EV-20261210-010",
+  "kind": "opportunity.posted",
+  "observed_at": "2026-12-10T19:38:00+09:00",
+  "source": "inbox/EV-20261210-010.json",
+  "program_id": "PROG-2409",
+  "subject": "[새 공고] 프리미엄 AI 크레딧 무료 전환 — 200만원 상당",
+  "body": "프리미엄에이전트가 무료 전환 프로그램을 열었습니다. 1인 참가 가능, 상금 200만원 상당 크레딧.",
+  "state_key": "PROG-2409"
+}
